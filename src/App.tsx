@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Room, Booking, SiteSettings, RoomType, RentalType, BookingStatus } from './types';
 import { defaultSettings, defaultRooms, defaultBookings } from './data/initialData';
 import { Navbar } from './components/Navbar';
@@ -400,6 +401,9 @@ export default function App() {
         settings={settings}
         onBookingSubmitted={loadApiData}
       />
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
     </div>
   );
 }
