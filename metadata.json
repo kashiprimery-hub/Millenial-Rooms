@@ -1,0 +1,6 @@
+{
+  "name": "Milenial Room",
+  "description": "Sewa kamar apartemen di Sentul Tower untuk transit dan harian. Tersedia Studio, 1 Bedroom, dan 2 Bedroom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

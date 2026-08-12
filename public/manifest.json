@@ -1,0 +1,22 @@
+{
+  "short_name": "Milenial Room",
+  "name": "Milenial Room - Sentul Tower Apartemen | Transit & Harian",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "Sewa kamar apartemen di Sentul Tower untuk transit dan harian. Studio, 1 Bedroom, 2 Bedroom."
+}
